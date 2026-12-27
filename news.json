@@ -1,18 +1,18 @@
 [
     {
         "source": "G1",
+        "title": "São Paulo registra neste sábado 37,2°C, maior temperatura do ano e recorde da estação de Interlagos - G1",
+        "timestamp": "2026-12-26T19:01:14Z"
+    },
+    {
+        "source": "BBC",
+        "title": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina - BBC",
+        "timestamp": "2026-12-26T15:58:49Z"
+    },
+    {
+        "source": "G1",
         "title": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais - G1",
         "timestamp": "2026-12-26T22:47:11Z"
-    },
-    {
-        "source": "UOL Notícias",
-        "title": "'Julgar é muito fácil', diz neta de idosa morta em incêndio em asilo de SC - UOL Notícias",
-        "timestamp": "2026-12-26T22:46:21Z"
-    },
-    {
-        "source": "Estadão",
-        "title": "Com 37,2°C, cidade de SP bate novo recorde de calor neste sábado - Estadão",
-        "timestamp": "2026-12-26T18:42:00Z"
     },
     {
         "source": "Poder360",
@@ -25,8 +25,8 @@
         "timestamp": "2026-12-26T21:24:43Z"
     },
     {
-        "source": "G1",
-        "title": "Rio chega aos 40°C neste sábado, e onda de calor deve continuar até 1º de janeiro - G1",
-        "timestamp": "2026-12-26T19:27:10Z"
+        "source": "MetSul Meteorologia",
+        "title": "Calor no Rio de Janeiro recuará brevemente antes de novos dias tórridos - MetSul Meteorologia",
+        "timestamp": "2026-12-26T22:12:43Z"
     }
 ]
